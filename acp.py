@@ -1,0 +1,16 @@
+print("My Daily Routine")
+print("--------------------")
+
+print("1. I wake up at 6:00 AM")
+print("2. I brush my teeth and take a shower")
+print("3. I eat breakfast")
+print("4. I go to school")
+print("5. I come home and eat lunch")
+print("6. I play games")
+print("7. I study for 2 hours")
+print("8. I eat dinner")
+print("9. I go to sleep at 9:00 PM")
+
+print("--------------------")
+print("Total study time in a week:")
+print(2 * 7, "hours")
